@@ -40,8 +40,3 @@ docker compose up airflow-standalone
 pytest tests/test_dag_imports.py
 ```
 
-## Notes
-
-- Your existing local virtualenv folders (`wsl_env`, `venv_wsl`) are not deleted automatically, but they are now ignored by Git.
-- The included Compose setup is for local development, not a full production deployment.
-- For production, use Kubernetes/Helm or a managed Airflow platform with separate scheduler/webserver/workers and externalized secrets.
